@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f9f9f9, #e0f7fa);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 450px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+.input-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#addBtn {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+#addBtn:hover {
+  background-color: #004d40;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.filter-btn, #clearAll {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #e0f2f1;
+  transition: 0.3s;
+}
+
+.filter-btn.active {
+  background-color: #00796b;
+  color: white;
+}
+
+.filter-btn:hover, #clearAll:hover {
+  background-color: #004d40;
+  color: white;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px;
+  background-color: #e0f2f1;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+li:hover {
+  background-color: #b2dfdb;
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-text {
+  flex: 1;
+  margin-right: 10px;
+}
+
+button.editBtn, button.deleteBtn {
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+button.editBtn {
+  background-color: #ffb300;
+}
+
+button.editBtn:hover {
+  background-color: #ffa000;
+}
+
+button.deleteBtn {
+  background-color: #e53935;
+  color: white;
+}
+
+button.deleteBtn:hover {
+  background-color: #b71c1c;
+}
